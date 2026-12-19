@@ -1,6 +1,8 @@
 # 从代码到实物 · 李秋瑛琦的仓库
 
 > HTML 日志页面：[index.html](index.html)
+>
+> 在线预览：[https://liqiuyingqi.github.io/from-code-to-reality/](https://liqiuyingqi.github.io/from-code-to-reality/)
 
 ## 介绍
 
