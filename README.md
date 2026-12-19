@@ -4,6 +4,8 @@
 >
 > 在线预览：[https://liqiuyingqi.github.io/from-code-to-reality/](https://liqiuyingqi.github.io/from-code-to-reality/)
 
+这学期我学习的内容将会在：https://gitee.com/li-qiuyingqi/from-code-to-reality  里面持续更新
+
 ## 介绍
 
 这是我在《从代码到实物：造你所想》课程中的作业仓库，
